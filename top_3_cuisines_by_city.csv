@@ -1,0 +1,25 @@
+city,cuisine,monthly_orders
+Ahmedabad,Biryani,362.53333333333336
+Ahmedabad,North Indian,315.875
+Ahmedabad,Fast Food,287.9
+Bengaluru,Biryani,700.6470588235294
+Bengaluru,North Indian,597.0689655172414
+Bengaluru,Fast Food,547.2258064516129
+Chennai,Biryani,513.9166666666666
+Chennai,Fast Food,413.9230769230769
+Chennai,North Indian,401.23809523809524
+Delhi,Biryani,688.9444444444445
+Delhi,North Indian,660.7878787878788
+Delhi,South Indian,603.2666666666667
+Hyderabad,Biryani,620.0
+Hyderabad,North Indian,431.10714285714283
+Hyderabad,South Indian,377.1875
+Kolkata,Biryani,456.55555555555554
+Kolkata,North Indian,378.0
+Kolkata,South Indian,323.8181818181818
+Mumbai,Biryani,750.5217391304348
+Mumbai,North Indian,665.4333333333333
+Mumbai,Fast Food,589.88
+Pune,Biryani,469.64285714285717
+Pune,North Indian,369.7894736842105
+Pune,Fast Food,351.8181818181818

@@ -1,0 +1,13 @@
+cuisine,restaurant_count,avg_monthly_orders,median_monthly_orders,avg_price,avg_rating
+Biryani,115,593.07,556.0,408.61,4.1
+North Indian,191,509.59,484.0,501.73,4.07
+Fast Food,153,468.22,438.0,290.07,3.79
+South Indian,122,442.54,424.5,254.92,4.2
+Chinese,141,380.3,367.0,405.96,3.88
+Pizza,95,333.25,304.0,565.16,4.01
+Mughlai,75,332.23,320.0,600.67,4.22
+Street Food,71,282.52,261.0,201.55,3.96
+Bakery,70,242.16,221.0,241.29,4.38
+Desserts,96,219.38,197.0,326.56,4.56
+Continental,64,159.16,148.5,1034.22,4.09
+Healthy Bowls,56,150.27,134.5,698.93,4.27

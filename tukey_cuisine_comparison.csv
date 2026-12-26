@@ -1,0 +1,67 @@
+group1,group2,meandiff,p-adj,lower,upper,reject
+Bakery,Biryani,350.9124,0.0,269.1003,432.7246,True
+Bakery,Chinese,138.1407,0.0,59.2343,217.0472,True
+Bakery,Continental,-83.0009,0.1379,-176.3356,10.3338,False
+Bakery,Desserts,-22.7821,0.9993,-107.6023,62.0381,False
+Bakery,Fast Food,226.0651,0.0,148.192,303.9382,True
+Bakery,Healthy Bowls,-91.8893,0.0812,-188.644,4.8654,False
+Bakery,Mughlai,90.0695,0.0479,0.3815,179.7575,True
+Bakery,North Indian,267.4292,0.0,192.027,342.8315,True
+Bakery,Pizza,91.0955,0.0235,6.0872,176.1037,True
+Bakery,South Indian,200.3838,0.0,119.4646,281.303,True
+Bakery,Street Food,40.364,0.9523,-50.5355,131.2634,False
+Biryani,Chinese,-212.7717,0.0,-280.5813,-144.9621,True
+Biryani,Continental,-433.9133,0.0,-518.0756,-349.751,True
+Biryani,Desserts,-373.6946,0.0,-448.3028,-299.0864,True
+Biryani,Fast Food,-124.8473,0.0,-191.4517,-58.243,True
+Biryani,Healthy Bowls,-442.8017,0.0,-530.7414,-354.862,True
+Biryani,Mughlai,-260.8429,0.0,-340.9419,-180.7439,True
+Biryani,North Indian,-83.4832,0.0012,-147.1811,-19.7853,True
+Biryani,Pizza,-259.8169,0.0,-334.6388,-184.995,True
+Biryani,South Indian,-150.5286,0.0,-220.6701,-80.3871,True
+Biryani,Street Food,-310.5484,0.0,-392.0017,-229.0952,True
+Chinese,Continental,-221.1416,0.0,-302.4822,-139.801,True
+Chinese,Desserts,-160.9229,0.0,-232.3329,-89.5129,True
+Chinese,Fast Food,87.9243,0.0003,24.9232,150.9255,True
+Chinese,Healthy Bowls,-230.03,0.0,-315.2732,-144.7869,True
+Chinese,Mughlai,-48.0712,0.6652,-125.2,29.0576,False
+Chinese,North Indian,129.2885,0.0,69.3684,189.2086,True
+Chinese,Pizza,-47.0452,0.5862,-118.6785,24.588,False
+Chinese,South Indian,62.2431,0.0947,-4.4865,128.9727,False
+Chinese,Street Food,-97.7767,0.0028,-176.311,-19.2425,True
+Continental,Desserts,60.2188,0.5031,-26.8704,147.3079,False
+Continental,Fast Food,309.066,0.0,228.7274,389.4045,True
+Continental,Healthy Bowls,-8.8884,1.0,-107.6383,89.8615,False
+Continental,Mughlai,173.0704,0.0,81.2336,264.9072,True
+Continental,North Indian,350.4301,0.0,272.4842,428.376,True
+Continental,Pizza,174.0964,0.0,86.824,261.3687,True
+Continental,South Indian,283.3847,0.0,200.0902,366.6793,True
+Continental,Street Food,123.3649,0.0009,30.3446,216.3852,True
+Desserts,Fast Food,248.8472,0.0,178.5807,319.1137,True
+Desserts,Healthy Bowls,-69.1071,0.3448,-159.852,21.6377,False
+Desserts,Mughlai,112.8517,0.0006,29.6826,196.0207,True
+Desserts,North Indian,290.2114,0.0,222.6935,357.7292,True
+Desserts,Pizza,113.8776,0.0001,35.778,191.9773,True
+Desserts,South Indian,223.166,0.0,149.538,296.7939,True
+Desserts,Street Food,63.1461,0.3746,-21.3279,147.6202,False
+Fast Food,Healthy Bowls,-317.9544,0.0,-402.2419,-233.6668,True
+Fast Food,Mughlai,-135.9956,0.0,-212.0669,-59.9242,True
+Fast Food,North Indian,41.3642,0.4676,-17.1885,99.9168,False
+Fast Food,Pizza,-134.9696,0.0,-205.463,-64.4762,True
+Fast Food,South Indian,-25.6812,0.9811,-91.1857,39.8232,False
+Fast Food,Street Food,-185.7011,0.0,-263.197,-108.2051,True
+Healthy Bowls,Mughlai,181.9588,0.0,86.6483,277.2693,True
+Healthy Bowls,North Indian,359.3185,0.0,277.3084,441.3287,True
+Healthy Bowls,Pizza,182.9848,0.0,92.0641,273.9054,True
+Healthy Bowls,South Indian,292.2731,0.0,205.1635,379.3827,True
+Healthy Bowls,Street Food,132.2533,0.0005,35.8019,228.7047,True
+Mughlai,North Indian,177.3597,0.0,103.8198,250.8997,True
+Mughlai,Pizza,1.026,1.0,-82.3348,84.3868,False
+Mughlai,South Indian,110.3143,0.0003,31.1276,189.5011,True
+Mughlai,Street Food,-49.7055,0.8063,-139.0662,39.6552,False
+North Indian,Pizza,-176.3338,0.0,-244.0877,-108.5798,True
+North Indian,South Indian,-67.0454,0.0234,-129.5923,-4.4985,True
+North Indian,Street Food,-227.0653,0.0,-302.0779,-152.0526,True
+Pizza,South Indian,109.2884,0.0001,35.4439,183.1328,True
+Pizza,Street Food,-50.7315,0.7192,-135.3944,33.9314,False
+South Indian,Street Food,-160.0199,0.0,-240.5761,-79.4636,True

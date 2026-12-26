@@ -1,0 +1,25 @@
+city,cuisine,restaurant_count,avg_monthly_orders,avg_rating,avg_price,rank
+Ahmedabad,Biryani,15,362.53,4.1,409.33,1.0
+Ahmedabad,North Indian,16,315.88,3.97,498.75,2.0
+Ahmedabad,Fast Food,10,287.9,3.88,318.0,3.0
+Bengaluru,Biryani,17,700.65,4.24,450.0,1.0
+Bengaluru,North Indian,29,597.07,4.04,510.34,2.0
+Bengaluru,Fast Food,31,547.23,3.76,286.45,3.0
+Chennai,Biryani,12,513.92,4.06,371.67,1.0
+Chennai,Fast Food,13,413.92,3.85,297.69,2.0
+Chennai,North Indian,21,401.24,4.14,494.29,3.0
+Delhi,Biryani,18,688.94,4.07,368.33,1.0
+Delhi,North Indian,33,660.79,4.09,467.88,2.0
+Delhi,South Indian,15,603.27,4.19,242.67,3.0
+Hyderabad,Biryani,7,620.0,4.26,440.0,1.0
+Hyderabad,North Indian,28,431.11,4.11,522.14,2.0
+Hyderabad,South Indian,16,377.19,4.14,238.75,3.0
+Kolkata,Biryani,9,456.56,4.06,453.33,1.0
+Kolkata,North Indian,15,378.0,4.03,512.0,2.0
+Kolkata,South Indian,11,323.82,4.14,261.82,3.0
+Mumbai,Biryani,23,750.52,4.06,400.43,1.0
+Mumbai,North Indian,30,665.43,4.06,486.0,2.0
+Mumbai,Fast Food,25,589.88,3.78,294.4,3.0
+Pune,Biryani,14,469.64,4.02,410.0,1.0
+Pune,North Indian,19,369.79,4.06,544.74,2.0
+Pune,Fast Food,11,351.82,3.95,337.27,3.0
