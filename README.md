@@ -198,3 +198,14 @@ The analysis can support Swiggy in:
 **Focus Areas:** Business Analytics, Python, Exploratory Data Analysis, Statistical Analysis and Business Strategy.
 
 **GitHub Repository:** https://github.com/bdas006/Swiggy-Capstone-Analysis
+### Rating and Monthly Order Relationship
+
+The analysis used Spearman correlation to examine the relationship between restaurant ratings, pricing, rating counts and monthly orders.
+
+Key findings:
+
+- Restaurant ratings showed a weak negative correlation with monthly orders (-0.121).
+- Restaurant price showed an almost negligible relationship with ratings (-0.016).
+- Monthly orders had a very weak positive relationship with rating count (0.100).
+
+The findings suggest that customer ratings alone are not a reliable indicator of restaurant demand. Swiggy should consider multiple factors, including cuisine popularity, city-level demand, pricing and restaurant visibility when making partnership decisions.
