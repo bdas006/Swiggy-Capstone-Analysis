@@ -46,15 +46,14 @@ After data cleaning, the analysis contains **1,249 records**.
 
 The project follows these stages:
 
-1. Data loading and initial inspection.
-2. Data cleaning and preparation.
-3. Handling missing or inconsistent records.
-4. Cuisine-wise demand analysis.
-5. City-wise cuisine comparison.
-6. Pricing and rating analysis.
-7. Statistical comparison using Tukey HSD.
-8. Visualisation through charts and heatmaps.
-9. Business insights and recommendations.
+1. Cuisine-wise demand analysis.
+2. City-wise cuisine comparison.
+3. Pricing and rating analysis.
+4. Spearman correlation analysis.
+5. One-Way ANOVA testing.
+6. Tukey HSD post-hoc comparison.
+7. Visualisation through charts and heatmaps.
+8. Business insights and recommendations.
 
 ## 6. Key Findings
 
@@ -86,17 +85,56 @@ These results suggest that Biryani is a strong category across several major cit
 
 ## 7. Statistical Analysis
 
+Statistical methods were applied to identify significant differences and relationships within restaurant demand, pricing and customer ratings.
+
+### 7.1 Tukey HSD – Cuisine Comparison
+
 A Tukey HSD post-hoc comparison was performed to examine differences in average monthly orders between cuisine groups.
 
-The analysis indicates statistically significant differences for several cuisine pairs.
+Key findings:
 
-For example:
 - Biryani showed significantly higher average monthly orders than Bakery.
 - Fast Food showed significantly higher average monthly orders than Bakery.
 - Some cuisine comparisons did not show statistically significant differences.
 
-A statistically significant result indicates evidence of a difference between group means; it does not establish that cuisine type causes higher demand.
+### 7.2 Spearman Correlation – Rating and Monthly Orders
 
+Spearman correlation was used to examine relationships between restaurant ratings, pricing, rating counts and monthly orders.
+
+Key findings:
+
+- Restaurant ratings showed a weak negative correlation with monthly orders (-0.121).
+- Restaurant price showed an almost negligible relationship with ratings (-0.016).
+- Monthly orders had a very weak positive relationship with rating count (0.100).
+
+These results suggest that restaurant ratings alone are not a reliable indicator of monthly demand.
+
+### 7.3 One-Way ANOVA – Price Segment Comparison
+
+A One-Way ANOVA test was conducted to determine whether average monthly orders differ across four restaurant price segments: Budget, Mid-Range, Premium and Luxury.
+
+**Results:**
+
+| Metric | Result |
+|---|---:|
+| F-statistic | 28.20 |
+| P-value | 9.06 × 10⁻¹⁸ |
+| Significance level | 0.05 |
+
+**Hypotheses:**
+
+- H₀: Average monthly orders are equal across all four price segments.
+- H₁: At least one price segment has a different average monthly order volume.
+
+**Conclusion:**
+
+Since the p-value is significantly below 0.05, the null hypothesis is rejected.
+
+The results indicate statistically significant differences in average monthly order volumes across the four price segments.
+
+A further Tukey HSD post-hoc test can identify which specific price segments differ significantly.
+
+These findings suggest that pricing category is associated with differences in restaurant demand within the analysed dataset.
 ## 8. Business Recommendations
 
 Based on the analysis:
@@ -174,21 +212,6 @@ The analysis can support Swiggy in:
 - Matplotlib
 - Seaborn
 - SciPy
-- ## 13. How to Run This Project
-
-1. Download or clone this GitHub repository.
-2. Open Swiggy_Capstone_Analysis.ipynb using Jupyter Notebook or Google Colab.
-3. Install the required Python libraries.
-4. Run the notebook cells sequentially.
-5. Review the generated CSV files, statistical results and visualisations.
-
-### Required Libraries
-
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- SciPy
 - ## 14. Author
 
 **Business Analytics Capstone Project**
@@ -198,15 +221,3 @@ The analysis can support Swiggy in:
 **Focus Areas:** Business Analytics, Python, Exploratory Data Analysis, Statistical Analysis and Business Strategy.
 
 **GitHub Repository:** https://github.com/bdas006/Swiggy-Capstone-Analysis
-
-- ## 15. Rating and Monthly Order Relationship
-
-The analysis used Spearman correlation to examine the relationship between restaurant ratings, pricing, rating counts and monthly orders.
-
-Key findings:
-
-- Restaurant ratings showed a weak negative correlation with monthly orders (-0.121).
-- Restaurant price showed an almost negligible relationship with ratings (-0.016).
-- Monthly orders had a very weak positive relationship with rating count (0.100).
-
-The findings suggest that customer ratings alone are not a reliable indicator of restaurant demand. Swiggy should consider multiple factors, including cuisine popularity, city-level demand, pricing and restaurant visibility when making partnership decisions.
