@@ -198,7 +198,8 @@ The analysis can support Swiggy in:
 **Focus Areas:** Business Analytics, Python, Exploratory Data Analysis, Statistical Analysis and Business Strategy.
 
 **GitHub Repository:** https://github.com/bdas006/Swiggy-Capstone-Analysis
-### 15. Rating and Monthly Order Relationship
+
+- ## 15. Rating and Monthly Order Relationship
 
 The analysis used Spearman correlation to examine the relationship between restaurant ratings, pricing, rating counts and monthly orders.
 
